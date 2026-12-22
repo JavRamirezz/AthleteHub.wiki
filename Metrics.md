@@ -78,3 +78,6 @@ The project includes experiments involving:
 - Contact Button Display: Evaluating the impact of displaying a Contact button on user interactions.
 
 The results can help the team understand how interface changes affect user engagement and feature usage.
+## 4. Metrics Collection Reference
+
+For additional details about the metrics collected by Athlete Hub, see the [METRICS.md](https://github.com/JavRamirezz/AthleteHub/blob/main/docs/METRICS.md) file.
